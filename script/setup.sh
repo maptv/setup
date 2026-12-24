@@ -339,6 +339,11 @@ duti -s com.neovide.neovide txt all
 
 duti -s org.jupyter.jupyterlab-desktop ipynb all
 
+# Claude
+curl https://github.com/maptv/setup/blob/main/.claude/keybindings.json -o ~/maptv/setup/.claude/keybindings.json --create-dirs
+
+curl https://github.com/maptv/setup/blob/main/.claude/settings.json -o ~/maptv/setup/.claude/settings.json
+
 # Hammerspoon
 curl https://raw.githubusercontent.com/maptv/setup/main/init.lua -o ~/.hammerspoon/init.lua --create-dirs
 
