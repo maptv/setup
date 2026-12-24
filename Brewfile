@@ -136,8 +136,6 @@ brew "the_platinum_searcher", link: false
 brew "the_silver_searcher"
 # Text interface for Git repositories
 brew "tig"
-# Simplified and community-driven man pages
-brew "tldr"
 # Terminal multiplexer
 brew "tmux"
 # Plugin manager for tmux
@@ -172,8 +170,6 @@ brew "zsh-fast-syntax-highlighting"
 brew "zsh-vi-mode"
 # View, print, and comment on PDF documents
 cask "adobe-acrobat-reader"
-# GPU-accelerated terminal emulator
-cask "alacritty"
 # Application launcher and productivity software
 cask "alfred"
 # Enable Windows-like alt-tab
@@ -182,10 +178,6 @@ cask "alt-tab"
 cask "basictex"
 # Desktop password and login vault
 cask "bitwarden"
-# 3D creation suite
-cask "chromedriver"
-# Clipboard manager with advanced features
-cask "copyq"
 # Write, edit, and chat about your code with AI
 cask "emacs-app"
 # Web browser
@@ -254,7 +246,6 @@ cask "zed"
 cask "zoom"
 # Collect, organise, cite, and share research sources
 cask "zotero"
-mas "Numbers", id: 409203825
 mas "Vimari", id: 1480933944
 mas "WhatsApp", id: 310633997
 vscode "aaron-bond.better-comments"
