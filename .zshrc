@@ -1061,3 +1061,6 @@ else
 fi
 unset __mamba_setup
 # <<< mamba initialize <<<
+
+test -e "${HOME}/.iterm2_shell_integration.zsh" && source "${HOME}/.iterm2_shell_integration.zsh"
+
