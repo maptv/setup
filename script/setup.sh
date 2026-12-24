@@ -2,9 +2,9 @@
 
 # Installation
 ## Run the command below in a terminal to set up a new macOS computer:
-## curl -s https://raw.githubusercontent.com/maptv/setup/main/scripts/setup.sh | /bin/bash
+## curl -s https://raw.githubusercontent.com/maptv/setup/main/script/setup.sh | /bin/bash
 
-## This README is a symlink to the [setup.sh](scripts/setup.sh) script in the [scripts](scripts) directory.
+## This README is a symlink to the [setup.sh](script/setup.sh) script in the [script](script) directory.
 
 # Why Mac?
 ## MacOS
@@ -340,9 +340,9 @@ duti -s com.neovide.neovide txt all
 duti -s org.jupyter.jupyterlab-desktop ipynb all
 
 # Claude
-curl https://github.com/maptv/setup/blob/main/.claude/keybindings.json -o ~/maptv/setup/.claude/keybindings.json --create-dirs
+curl https://raw.githubusercontent.com/maptv/setup/main/.claude/keybindings.json -o ~/maptv/setup/.claude/keybindings.json --create-dirs
 
-curl https://github.com/maptv/setup/blob/main/.claude/settings.json -o ~/maptv/setup/.claude/settings.json
+curl https://raw.githubusercontent.com/maptv/setup/main/.claude/settings.json -o ~/maptv/setup/.claude/settings.json
 
 # Hammerspoon
 curl https://raw.githubusercontent.com/maptv/setup/main/init.lua -o ~/.hammerspoon/init.lua --create-dirs

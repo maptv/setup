@@ -9,7 +9,7 @@
       {
         "hooks" : [
           {
-            "command" : "\/Users\/martinlaptev\/.config\/iterm2\/cc-status",
+            "command" : "\"$HOME\/.config\/iterm2\/it2\" handle-agent-hook",
             "type" : "command"
           }
         ]
@@ -19,7 +19,7 @@
       {
         "hooks" : [
           {
-            "command" : "\/Users\/martinlaptev\/.config\/iterm2\/cc-status",
+            "command" : "\"$HOME\/.config\/iterm2\/it2\" handle-agent-hook",
             "type" : "command"
           }
         ]
@@ -29,7 +29,7 @@
       {
         "hooks" : [
           {
-            "command" : "\/Users\/martinlaptev\/.config\/iterm2\/cc-status",
+            "command" : "\"$HOME\/.config\/iterm2\/it2\" handle-agent-hook",
             "type" : "command"
           }
         ]
@@ -39,7 +39,7 @@
       {
         "hooks" : [
           {
-            "command" : "\/Users\/martinlaptev\/.config\/iterm2\/cc-status",
+            "command" : "\"$HOME\/.config\/iterm2\/it2\" handle-agent-hook",
             "type" : "command"
           }
         ]
@@ -49,7 +49,7 @@
       {
         "hooks" : [
           {
-            "command" : "\/Users\/martinlaptev\/.config\/iterm2\/cc-status",
+            "command" : "\"$HOME\/.config\/iterm2\/it2\" handle-agent-hook",
             "type" : "command"
           }
         ]
@@ -59,7 +59,7 @@
       {
         "hooks" : [
           {
-            "command" : "\/Users\/martinlaptev\/.config\/iterm2\/cc-status",
+            "command" : "\"$HOME\/.config\/iterm2\/it2\" handle-agent-hook",
             "type" : "command"
           }
         ]
@@ -69,7 +69,7 @@
       {
         "hooks" : [
           {
-            "command" : "\/Users\/martinlaptev\/.config\/iterm2\/cc-status",
+            "command" : "\"$HOME\/.config\/iterm2\/it2\" handle-agent-hook",
             "type" : "command"
           }
         ]
@@ -79,7 +79,7 @@
       {
         "hooks" : [
           {
-            "command" : "\/Users\/martinlaptev\/.config\/iterm2\/cc-status",
+            "command" : "\"$HOME\/.config\/iterm2\/it2\" handle-agent-hook",
             "type" : "command"
           }
         ]
@@ -89,7 +89,7 @@
       {
         "hooks" : [
           {
-            "command" : "\/Users\/martinlaptev\/.config\/iterm2\/cc-status",
+            "command" : "\"$HOME\/.config\/iterm2\/it2\" handle-agent-hook",
             "type" : "command"
           }
         ]
@@ -99,11 +99,16 @@
       {
         "hooks" : [
           {
-            "command" : "\/Users\/martinlaptev\/.config\/iterm2\/cc-status",
+            "command" : "\"$HOME\/.config\/iterm2\/it2\" handle-agent-hook",
             "type" : "command"
           }
         ]
       }
+    ]
+  },
+  "permissions" : {
+    "allow" : [
+      "Bash(~\/.config\/iterm2\/it2 session set-var --peer-name Browser user.browserURL:*)"
     ]
   },
   "theme" : "dark"
