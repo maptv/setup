@@ -531,8 +531,6 @@ touch ~/bibliography.bib
 # Set up emacs
 
 ### Spacemacs
-#### Not in ~/.emacs.d: Emacs prefers it over ~/.config/emacs, so it would shadow Doom.
-#### Launch Spacemacs with: emacs --init-directory ~/.config/spacemacs
 rm -rf ~/.config/spacemacs
 
 git clone --depth 1 https://github.com/syl20bnr/spacemacs ~/.config/spacemacs
