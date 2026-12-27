@@ -53,7 +53,7 @@ coc: ~/.vim/coc-settings.json ~/.config/nvim/coc-settings.json
 conda: $(shell brew --prefix)/bin/conda
 copyq: /Applications/CopyQ.app
 default: ~/Library/KeyBindings/DefaultKeyBinding.dict
-emacs: $(EMACS) ~/.emacs.d ~/.spacemacs ~/.doom.d ~/.config/doom ~/.config/doom/config.el ~/.config/doom/package.el
+emacs: $(EMACS) ~/.config/spacemacs ~/.spacemacs ~/.doom.d ~/.config/doom ~/.config/doom/config.el ~/.config/doom/package.el
 eza: $(EZA)
 fasd: $(FASD)
 fd: $(FD)
@@ -155,8 +155,8 @@ $(EMACS):
 	-brew install emacs
 	-brew link --overwrite emacs
 	ln -fs ~/maptv/setup/init.el ~/.config/emacs/init.el
-~/.emacs.d:
-	-git clone https://github.com/syl20bnr/spacemacs ~/.emacs.d
+~/.config/spacemacs:
+	-git clone https://github.com/syl20bnr/spacemacs ~/.config/spacemacs
 ~/.spacemacs: ~/maptv/setup/.spacemacs
 	-ln -fs ~/maptv/setup/.spacemacs ~/.spacemacs
 ~/.doom.d:

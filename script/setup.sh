@@ -531,14 +531,16 @@ touch ~/bibliography.bib
 # Set up emacs
 
 ### Spacemacs
-rm -rf ~/.emacs.d
+#### Not in ~/.emacs.d: Emacs prefers it over ~/.config/emacs, so it would shadow Doom.
+#### Launch Spacemacs with: emacs --init-directory ~/.config/spacemacs
+rm -rf ~/.config/spacemacs
 
-git clone --depth 1 https://github.com/syl20bnr/spacemacs ~/.emacs.d
+git clone --depth 1 https://github.com/syl20bnr/spacemacs ~/.config/spacemacs
 
 curl https://raw.githubusercontent.com/maptv/setup/main/.spacemacs -o ~/.spacemacs
 
 #### Launch spacemacs as daemon to finish setup
-/opt/homebrew/bin/emacs --no-window-system --daemon --no-init-file --load ~/.emacs.d/init.el
+/opt/homebrew/bin/emacs --no-window-system --daemon --init-directory ~/.config/spacemacs
 
 ### Doom emacs
 export DOOMDIR=$HOME/.config/doom

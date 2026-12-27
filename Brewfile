@@ -188,6 +188,7 @@ cask "font-hack-nerd-font"
 cask "font-hasklug-nerd-font"
 cask "font-inconsolata-nerd-font"
 cask "font-iosevka-nerd-font"
+cask "font-symbols-only-nerd-font"
 # 3D parametric modeller
 cask "gimp"
 # Desktop client for GitHub repositories
